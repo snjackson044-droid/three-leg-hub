@@ -609,7 +609,7 @@
     },
     {
       "name": "Leg3",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Leg3",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -624,7 +624,7 @@
     },
     {
       "name": "CALL-VARS (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/CallVars",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -641,7 +641,7 @@
     },
     {
       "name": "FoxMail (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/FoxMail",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -656,7 +656,7 @@
     },
     {
       "name": "OmniWeaver (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/OmniWeaver",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -671,7 +671,7 @@
     },
     {
       "name": "Ascension Engine (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AscensionEngine",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -688,7 +688,7 @@
     },
     {
       "name": "New Jerusalem AI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/NewJerusalem",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -705,7 +705,7 @@
     },
     {
       "name": "Equallibrim-Engine (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Equallibrim",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -720,7 +720,7 @@
     },
     {
       "name": "ForceFieldAI9 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ForceField",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -735,7 +735,7 @@
     },
     {
       "name": "AIDoors9 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AIDoors",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -750,7 +750,7 @@
     },
     {
       "name": "WebsiteEngineeringSite (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/WebsiteEngineering",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -768,7 +768,7 @@
     },
     {
       "name": "ScanLinkAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ScanLink",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -784,7 +784,7 @@
     },
     {
       "name": "NsonEngine1-2-3AI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/NsonEngine",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -800,7 +800,7 @@
     },
     {
       "name": "BlackLawAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/BlackLaw",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -816,7 +816,7 @@
     },
     {
       "name": "RealityBridge (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/RealityBridge",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -832,7 +832,7 @@
     },
     {
       "name": "MAN (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Man",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -848,7 +848,7 @@
     },
     {
       "name": "ContainmentUnit9 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ContainmentUnit",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -864,7 +864,7 @@
     },
     {
       "name": "StarShipAI9 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/StarShip",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -880,7 +880,7 @@
     },
     {
       "name": "XrHolodeck (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/XrHolodeck",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -896,7 +896,7 @@
     },
     {
       "name": "Cloaking_CAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Cloaking",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -912,7 +912,7 @@
     },
     {
       "name": "PenAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/PenAI",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -928,7 +928,7 @@
     },
     {
       "name": "GeoFenceAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/GeoFence",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -944,7 +944,7 @@
     },
     {
       "name": "SabbathWeaverAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SabbathWeaver",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -964,7 +964,7 @@
     },
     {
       "name": "Oracle Out (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/OracleOut",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -980,7 +980,7 @@
     },
     {
       "name": "MemNonAIME (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/MemNon",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -996,7 +996,7 @@
     },
     {
       "name": "SaulWattsTurbine (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SaulWatts",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1012,7 +1012,7 @@
     },
     {
       "name": "SOL-TriggerCognitionApp (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SolTrigger",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1028,7 +1028,7 @@
     },
     {
       "name": "VibeCodeAcademyAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/VibeCode",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1044,7 +1044,7 @@
     },
     {
       "name": "PlatinumDomeAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/PlatinumDome",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1060,7 +1060,7 @@
     },
     {
       "name": "Cloud9AI99 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Cloud9",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1076,7 +1076,7 @@
     },
     {
       "name": "ObserverEngine (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Observer",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1092,7 +1092,7 @@
     },
     {
       "name": "Call_VarsAI14 (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/CallVarsAI14",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1108,7 +1108,7 @@
     },
     {
       "name": "AI MAN (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AiMan",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1124,7 +1124,7 @@
     },
     {
       "name": "TheTransMuterAI (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/TransMuter",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1143,7 +1143,7 @@
     },
     {
       "name": "QT (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Qt",
       "build": {
         "linux": "dotnet build -o {out}",
@@ -1159,7 +1159,7 @@
     },
     {
       "name": "RobotEngine (C#)",
-      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "repo": "snjackson044-droid/three-leg-hub",
       "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Robot",
       "build": {
         "linux": "dotnet build -o {out}",
