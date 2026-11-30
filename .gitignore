@@ -1,0 +1,6 @@
+# Build outputs — rebuilt by hub.py / dotnet build, never pushed.
+build/
+runs/
+leg3/*/bin/
+leg3/*/obj/
+*.user

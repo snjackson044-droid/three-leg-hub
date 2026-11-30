@@ -1,0 +1,85 @@
+
+THREE-LEG HUB — one screen
+Project                         Build     Run             Result  
+------------------------------------------------------------------
+Call_VarsAI14                   OK        OK              PASS    
+RobotEngine                     OK        OK              PASS    
+MemNonAIME                      OK        OK              PASS    
+ScanLinkAI                      OK        OK              PASS    
+FoxMail                         OK        OK              PASS    
+CALL-VARS                       OK        OK              PASS    
+OmniWeaver                      OK        OK              PASS    
+Ascension Engine                OK        OK              PASS    
+New Jerusalem AI                OK        OK              PASS    
+Equallibrim-Engine              OK        OK              PASS    
+ForceFieldAI9                   OK        OK              PASS    
+BlackLawAI                      OK        OK              PASS    
+RealityBridge                   OK        OK              PASS    
+MAN                             OK        OK              PASS    
+ContainmentUnit9                OK        OK              PASS    
+StarShipAI9                     OK        OK              PASS    
+XrHolodeck                      OK        OK              PASS    
+Cloaking_CAI                    OK        OK              PASS    
+PenAI                           OK        OK              PASS    
+Oracle Out                      OK        OK              PASS    
+ObserverEngine                  OK        OK              PASS    
+TheTransMuterAI                 OK        OK              PASS    
+Cloud9AI99                      OK        OK              PASS    
+AI MAN                          OK        OK              PASS    
+NsonEngine1-2-3AI               OK        OK              PASS    
+WebsiteEngineeringSite          OK        OK              PASS    
+SabbathWeaverAI                 OK        OK              PASS    
+VibeCodeAcademyAI               OK        OK              PASS    
+AIDoors9                        OK        OK              PASS    
+SaulWattsTurbine                OK        OK              PASS    
+QT                              OK        OK              PASS    
+Portfolio                       OK        OK              PASS    
+PlatinumDomeAI                  OK        OK              PASS    
+SOL-TriggerCognitionApp         OK        OK              PASS    
+Ascension Engine (025 copy)     OK        OK              PASS    
+GeoFenceAI                      -         OK              PASS    
+Leg3                            OK        OK              PASS    
+CALL-VARS (C#)                  OK        OK              PASS    
+FoxMail (C#)                    OK        OK              PASS    
+------------------------------------------------------------------
+39 of 39 passing
+[Call_VarsAI14] last line: Shutting down Call_Vars Engine...
+[RobotEngine] last line: Particles: 10
+[MemNonAIME] last line: Element 2: id=3, value=3.8
+[ScanLinkAI] last line: ScanLink shutting down.
+[FoxMail] last line: Welcome to FoxMail: Dual Arithmetic Enabled.
+[CALL-VARS] last line: CALL-VARS shutdown complete.
+[OmniWeaver] last line: Core execution terminated.
+[Ascension Engine] last line: ASCENSION ENGINE TERMINATED.
+[New Jerusalem AI] last line: New Jerusalem AI shutting down.
+[Equallibrim-Engine] last line: =================================
+[ForceFieldAI9] last line: Simulation complete. Final time: 1.00
+[BlackLawAI] last line: BlackLawAI9 shutting down.
+[RealityBridge] last line: Press ENTER to exit.
+[MAN] last line: Management Asset Network offline.
+[ContainmentUnit9] last line: >>> PROTOCOL COMPLETE <<<
+[StarShipAI9] last line: ╚════════════════════════════════════╝
+[XrHolodeck] last line: XrHolodeck shutting down.
+[Cloaking_CAI] last line: Simulation finished
+[PenAI] last line: Engagement Complete
+[Oracle Out] last line: System closed safely.
+[ObserverEngine] last line: Press Enter to exit...
+[TheTransMuterAI] last line: ✅ AI Optimization Score: 0.5500
+[Cloud9AI99] last line: Cloud9AI99 shutting down.
+[AI MAN] last line: [OMNI MAN] System shutdown complete. Ledger entries: 12
+[NsonEngine1-2-3AI] last line: NsonEngine shutting down.
+[WebsiteEngineeringSite] last line: [ProgramBuilderEngine] Shutdown
+[SabbathWeaverAI] last line: Sabbath Weaver finished.
+[VibeCodeAcademyAI] last line: Thank you for using VibecodingAcademy!
+[AIDoors9] last line: >
+[SaulWattsTurbine] last line: SaulWatts Turbine demo complete.
+[QT] last line: Done.
+[Portfolio] last line: Completed Projects: 1/30
+[PlatinumDomeAI] last line: Select: Shutting down PlatinumDomeAI.
+[SOL-TriggerCognitionApp] last line: >
+[Ascension Engine (025 copy)] last line: [State Change] New state: IDLE
+[GeoFenceAI] last line: ℹ duration_ms 156.062571
+[Leg3] last line: Leg 1: C++ projects. Leg 2: Python runner. Leg 3: C#.
+[CALL-VARS (C#)] last line: CALL-VARS shutdown complete.
+[FoxMail (C#)] last line: Welcome to FoxMail: Dual Arithmetic Enabled.
+

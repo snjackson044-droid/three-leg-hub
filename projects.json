@@ -1,0 +1,1177 @@
+{
+  "projects": [
+    {
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} AIEngine.cpp AIEquationEngine.cpp Loop.cpp main.cpp MathTypes.cpp Memory.cpp Orchestrator.cpp rasterizer.cpp state.cpp TriangleLayer.cpp VRDevice.cpp VREngine.cpp VRInput.cpp VRRenderer.cpp",
+        "windows": "msbuild Call_VarsAI14.sln /p:Configuration=Debug /p:Platform=x64"
+      },
+      "expected_output": "Final Result (perimeter): 12",
+      "name": "Call_VarsAI14",
+      "repo": "Snjackson025/Call_VarsAI14",
+      "run": {
+        "linux": "{out}",
+        "windows": "x64\\Debug\\Call_VarsAI14.exe"
+      },
+      "source_dir": "/home/hatch/workspace/call-vars-ai14-github",
+      "timeout_seconds": 30
+    },
+    {
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} RobotEngine.cpp",
+        "windows": "msbuild RobotEngine.sln /p:Configuration=Debug /p:Platform=x64"
+      },
+      "expected_output": "Particles: 10",
+      "name": "RobotEngine",
+      "repo": "Snjackson025/RobotEngine",
+      "run": {
+        "linux": "{out}",
+        "windows": "x64\\Debug\\RobotEngine.exe"
+      },
+      "source_dir": "/home/hatch/workspace/robot-engine-github",
+      "timeout_seconds": 30
+    },
+    {
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} MEMNONAIME.cpp",
+        "windows": "msbuild MEMNONAIME.sln /p:Configuration=Debug /p:Platform=x64"
+      },
+      "expected_output": "Element 2: id=3, value=3.8",
+      "name": "MemNonAIME",
+      "repo": "Snjackson025/MEMNONAIME",
+      "run": {
+        "linux": "{out}",
+        "windows": "x64\\Debug\\MEMNONAIME.exe"
+      },
+      "source_dir": "/home/hatch/workspace/memnon-aime-github",
+      "timeout_seconds": 30
+    },
+    {
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} ScanLinkAI.cpp",
+        "windows": [
+          "cmake -S . -B build",
+          "cmake --build build --config Debug"
+        ]
+      },
+      "expected_output": "ScanLink shutting down.",
+      "name": "ScanLinkAI",
+      "repo": "Snjackson025/ScanLinkAI",
+      "run": {
+        "linux": "{out}",
+        "windows": "build\\Debug\\ScanLinkAI.exe"
+      },
+      "source_dir": "/home/hatch/workspace/scanlink-ai-github",
+      "stdin": "1\n0\n",
+      "timeout_seconds": 30
+    },
+    {
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} foxmail.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} foxmail.cpp"
+      },
+      "expected_output": "FOXMAIL INBOX",
+      "name": "FoxMail",
+      "repo": "snjackson044-droid/FoxMail",
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      },
+      "source_dir": "/home/hatch/workspace/foxmail-github",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "CALL-VARS",
+      "repo": "snjackson044-droid/CALL_Vars14Ai",
+      "source_dir": "/home/hatch/workspace/call-vars-github",
+      "stdin": "0\n",
+      "expected_output": "shutdown complete",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} call_vars.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} call_vars.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "OmniWeaver",
+      "repo": "snjackson044-droid/OmniWeaver",
+      "source_dir": "/home/hatch/workspace/omniweaver-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} omniweaver.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} omniweaver.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "Ascension Engine",
+      "repo": "snjackson044-droid/Ascension-Engine",
+      "source_dir": "/home/hatch/workspace/ascension-github",
+      "stdin": "0\n",
+      "expected_output": "TERMINATED",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} ascension.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} ascension.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "New Jerusalem AI",
+      "repo": "snjackson044-droid/New-Jerusalem-",
+      "source_dir": "/home/hatch/workspace/newjerusalem-github",
+      "stdin": "0\n",
+      "expected_output": "shutting down",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} newjerusalem.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} newjerusalem.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "Equallibrim-Engine",
+      "repo": "Snjackson025/Equallibrim-Engine",
+      "source_dir": "/home/hatch/workspace/equallibrim-github",
+      "stdin": "",
+      "expected_output": "EQUILIBRIUM ENGINE COMPLETE",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} equallibrim.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} equallibrim.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "ForceFieldAI9",
+      "repo": "Snjackson025/ForceFieldAI9",
+      "source_dir": "/home/hatch/workspace/forcefield-ai9-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} forcefield.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} forcefield.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "BlackLawAI",
+      "repo": "Snjackson025/BlackLawAI",
+      "source_dir": "/home/hatch/workspace/blacklaw-ai-github",
+      "stdin": "0\n",
+      "expected_output": "BlackLawAI9 shutting down",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} BlackLawAI.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} BlackLawAI.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "RealityBridge",
+      "repo": "Snjackson025/RealityBridge",
+      "source_dir": "/home/hatch/workspace/realitybridge-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} RealityBridge.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} RealityBridge.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "MAN",
+      "repo": "Snjackson025/AI-MAN-Managment-Asset-Network",
+      "source_dir": "/home/hatch/workspace/man-github",
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} 'AI MAN Managment Asset Network.cpp'",
+        "windows": "g++ -std=c++17 -O2 -o {out} 'AI MAN Managment Asset Network.cpp'"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "ContainmentUnit9",
+      "repo": "Snjackson025/CONTAINMENTUNIT9",
+      "source_dir": "/home/hatch/workspace/containment-unit9-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 45,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} CONTAINMENTUNIT9.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} CONTAINMENTUNIT9.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "StarShipAI9",
+      "repo": "Snjackson025/STARSHIPE1AI",
+      "source_dir": "/home/hatch/workspace/starship-ai9-github",
+      "stdin": "6\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} STARSHIPE1AI.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} STARSHIPE1AI.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "XrHolodeck",
+      "repo": "Snjackson025/XRHolodeckProject",
+      "source_dir": "/home/hatch/workspace/xrholodeck-github",
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} XRHolodeckProject.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} XRHolodeckProject.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "Cloaking_CAI",
+      "repo": "Snjackson025/CLOAKINGC_AI",
+      "source_dir": "/home/hatch/workspace/cloaking-ai-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} CLOAKINGC_AI.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} CLOAKINGC_AI.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "PenAI",
+      "repo": "Snjackson025/PENAI",
+      "source_dir": "/home/hatch/workspace/penai-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} PENAI.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} PENAI.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "Oracle Out",
+      "repo": "Snjackson025/OracleOut_Eye.cpp",
+      "source_dir": "/home/hatch/workspace/oracle-out-github",
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} OracleOut_Eye.cpp.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} OracleOut_Eye.cpp.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "ObserverEngine",
+      "repo": "Snjackson025/ObserverEngine",
+      "source_dir": "/home/hatch/workspace/observer-engine-github",
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} ObserverEngine.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} ObserverEngine.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "TheTransMuterAI",
+      "repo": "Snjackson025/TheTransMuterAI",
+      "source_dir": "/home/hatch/workspace/transmuter-ai-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++23 -O2 -o {out} TheTransMuterAI.cpp",
+        "windows": "g++ -std=c++23 -O2 -o {out} TheTransMuterAI.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      },
+      "setup_files": [
+        "code_optimizer_model.tflite"
+      ]
+    },
+    {
+      "name": "Cloud9AI99",
+      "repo": "Snjackson025/Cloud9AI99",
+      "source_dir": "/home/hatch/workspace/cloud9-ai99-github",
+      "stdin": "12\n",
+      "expected_output": "shutting down",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} Cloud9AI99.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} Cloud9AI99.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "AI MAN",
+      "repo": "Snjackson025/AI-MAN-repo",
+      "source_dir": "/home/hatch/workspace/aiman-github",
+      "stdin": "",
+      "expected_output": "Ledger entries: 12",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} AIMAN.cpp -lcrypto",
+        "windows": "g++ -std=c++17 -O2 -o {out} AIMAN.cpp -lcrypto"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "NsonEngine1-2-3AI",
+      "repo": "Snjackson025/Nsonengine1-2-3-AI",
+      "source_dir": "/home/hatch/workspace/nsonengine-github",
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} 'Nsonengine1 2 3 AI.cpp'",
+        "windows": "g++ -std=c++17 -O2 -o {out} 'Nsonengine1 2 3 AI.cpp'"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "WebsiteEngineeringSite",
+      "repo": "Snjackson025/WebsiteEngineeringSite",
+      "source_dir": "/home/hatch/workspace/website-engineering-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} WebsiteEngineeringSite.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} WebsiteEngineeringSite.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      },
+      "args": [
+        "--demo"
+      ]
+    },
+    {
+      "name": "SabbathWeaverAI",
+      "repo": "Snjackson025/SabbathWeaverAI",
+      "source_dir": "/home/hatch/workspace/sabbathweaver-ai-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} main.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} main.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      },
+      "args": [
+        "--frames",
+        "3"
+      ]
+    },
+    {
+      "name": "VibeCodeAcademyAI",
+      "repo": "Snjackson025/VibeCodeAcademyAI",
+      "source_dir": "/home/hatch/workspace/vibecode-academy-github",
+      "stdin": "5\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} src/main.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} src/main.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "AIDoors9",
+      "repo": "Snjackson025/AIDoors9",
+      "source_dir": "/home/hatch/workspace/aidoors9-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} DoorsAI9.cpp Door.cpp Padded.cpp PSOEngine.cpp AtomicStigmergyField.cpp ThreadPool.cpp Vector7D.cpp WorkStealingQueue.cpp -pthread",
+        "windows": "g++ -std=c++17 -O2 -o {out} DoorsAI9.cpp Door.cpp Padded.cpp PSOEngine.cpp AtomicStigmergyField.cpp ThreadPool.cpp Vector7D.cpp WorkStealingQueue.cpp -pthread"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "SaulWattsTurbine",
+      "repo": "Snjackson025/SaulWattsTurbine",
+      "source_dir": "/home/hatch/workspace/saulwatts-turbine-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} SaulWattsTurbine.cpp ClockInverter.cpp ComputeBlade.cpp PotionReservoir.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} SaulWattsTurbine.cpp ClockInverter.cpp ComputeBlade.cpp PotionReservoir.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "QT",
+      "repo": "Snjackson025/QT",
+      "source_dir": "/home/hatch/workspace/qt-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": "g++ -std=c++17 -O2 -o {out} QuantumTechnology/QuantumTechnology.cpp QuantumTechnology/QTState.cpp",
+        "windows": "g++ -std=c++17 -O2 -o {out} QuantumTechnology/QuantumTechnology.cpp QuantumTechnology/QTState.cpp"
+      },
+      "run": {
+        "linux": "{out}",
+        "windows": "{out}"
+      }
+    },
+    {
+      "name": "Portfolio",
+      "repo": "Snjackson025/Portfolio",
+      "source_dir": "/home/hatch/workspace/portfolio-github",
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": [
+          "cmake -S . -B build",
+          "cmake --build build"
+        ],
+        "windows": [
+          "cmake -S . -B build",
+          "cmake --build build --config Debug"
+        ]
+      },
+      "run": {
+        "linux": "{src}/build/Portfolio",
+        "windows": "{src}/build/Debug/Portfolio"
+      }
+    },
+    {
+      "name": "PlatinumDomeAI",
+      "repo": "Snjackson025/PlatinumDomeAI",
+      "source_dir": "/home/hatch/workspace/platinumdome-ai-github",
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": [
+          "cmake -S . -B build",
+          "cmake --build build"
+        ],
+        "windows": [
+          "cmake -S . -B build",
+          "cmake --build build --config Debug"
+        ]
+      },
+      "run": {
+        "linux": "{src}/build/PlatinumDomeAI",
+        "windows": "{src}/build/Debug/PlatinumDomeAI"
+      }
+    },
+    {
+      "name": "SOL-TriggerCognitionApp",
+      "repo": "Snjackson025/SOL-TriggerCognitionApp",
+      "source_dir": "/home/hatch/workspace/soltrigger-github",
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": [
+          "cmake -S . -B build",
+          "cmake --build build"
+        ],
+        "windows": [
+          "cmake -S . -B build",
+          "cmake --build build --config Debug"
+        ]
+      },
+      "run": {
+        "linux": "{src}/build/soltrigger",
+        "windows": "{src}/build/Debug/soltrigger"
+      }
+    },
+    {
+      "name": "Ascension Engine (025 copy)",
+      "repo": "Snjackson025/Ascension-Engine",
+      "source_dir": "/home/hatch/workspace/ascension-025",
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30,
+      "build": {
+        "linux": [
+          "cmake -S . -B build",
+          "cmake --build build"
+        ],
+        "windows": [
+          "cmake -S . -B build",
+          "cmake --build build --config Debug"
+        ]
+      },
+      "run": {
+        "linux": "{src}/build/CMakeTarget",
+        "windows": "{src}/build/Debug/CMakeTarget"
+      }
+    },
+    {
+      "name": "GeoFenceAI",
+      "repo": "Snjackson025/GeoFenceAI",
+      "source_dir": "/home/hatch/workspace/geofence-ai-github",
+      "stdin": "",
+      "expected_output": "pass 4",
+      "timeout_seconds": 30,
+      "build": null,
+      "run": {
+        "linux": "node --test test/shapes.test.js",
+        "windows": "node --test test/shapes.test.js"
+      },
+      "run_in": "source"
+    },
+    {
+      "name": "Leg3",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Leg3",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Leg3.dll",
+        "windows": "dotnet {out}/Leg3.dll"
+      },
+      "expected_output": "Leg 3 online: C# leg standing by.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "CALL-VARS (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/CallVars",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/CallVars.dll",
+        "windows": "dotnet {out}/CallVars.dll"
+      },
+      "args": [],
+      "stdin": "0\n",
+      "expected_output": "CALL-VARS shutdown complete.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "FoxMail (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/FoxMail",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/FoxMail.dll",
+        "windows": "dotnet {out}/FoxMail.dll"
+      },
+      "expected_output": "FOXMAIL INBOX",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "OmniWeaver (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/OmniWeaver",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/OmniWeaver.dll",
+        "windows": "dotnet {out}/OmniWeaver.dll"
+      },
+      "expected_output": "Core execution terminated.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Ascension Engine (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AscensionEngine",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/AscensionEngine.dll",
+        "windows": "dotnet {out}/AscensionEngine.dll"
+      },
+      "args": [],
+      "stdin": "0\n",
+      "expected_output": "TERMINATED",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "New Jerusalem AI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/NewJerusalem",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/NewJerusalem.dll",
+        "windows": "dotnet {out}/NewJerusalem.dll"
+      },
+      "args": [],
+      "stdin": "0\n",
+      "expected_output": "shutting down",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Equallibrim-Engine (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Equallibrim",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Equallibrim.dll",
+        "windows": "dotnet {out}/Equallibrim.dll"
+      },
+      "expected_output": "EQUILIBRIUM ENGINE COMPLETE",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "ForceFieldAI9 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ForceField",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/ForceField.dll",
+        "windows": "dotnet {out}/ForceField.dll"
+      },
+      "expected_output": "Simulation complete. Final time: 1.00",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "AIDoors9 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AIDoors",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/AIDoors.dll",
+        "windows": "dotnet {out}/AIDoors.dll"
+      },
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "WebsiteEngineeringSite (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/WebsiteEngineering",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/WebsiteEngineering.dll",
+        "windows": "dotnet {out}/WebsiteEngineering.dll"
+      },
+      "args": [
+        "--demo"
+      ],
+      "expected_output": "[ProgramBuilderEngine] Shutdown",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "ScanLinkAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ScanLink",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/ScanLink.dll",
+        "windows": "dotnet {out}/ScanLink.dll"
+      },
+      "stdin": "1\n0\n",
+      "expected_output": "ScanLink shutting down.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "NsonEngine1-2-3AI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/NsonEngine",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/NsonEngine.dll",
+        "windows": "dotnet {out}/NsonEngine.dll"
+      },
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "BlackLawAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/BlackLaw",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/BlackLaw.dll",
+        "windows": "dotnet {out}/BlackLaw.dll"
+      },
+      "stdin": "0\n",
+      "expected_output": "BlackLawAI9 shutting down",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "RealityBridge (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/RealityBridge",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/RealityBridge.dll",
+        "windows": "dotnet {out}/RealityBridge.dll"
+      },
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "MAN (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Man",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Man.dll",
+        "windows": "dotnet {out}/Man.dll"
+      },
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "ContainmentUnit9 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/ContainmentUnit",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/ContainmentUnit.dll",
+        "windows": "dotnet {out}/ContainmentUnit.dll"
+      },
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 45
+    },
+    {
+      "name": "StarShipAI9 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/StarShip",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/StarShip.dll",
+        "windows": "dotnet {out}/StarShip.dll"
+      },
+      "stdin": "6\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "XrHolodeck (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/XrHolodeck",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/XrHolodeck.dll",
+        "windows": "dotnet {out}/XrHolodeck.dll"
+      },
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Cloaking_CAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Cloaking",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Cloaking.dll",
+        "windows": "dotnet {out}/Cloaking.dll"
+      },
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "PenAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/PenAI",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/PenAI.dll",
+        "windows": "dotnet {out}/PenAI.dll"
+      },
+      "stdin": "",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "GeoFenceAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/GeoFence",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/GeoFence.dll",
+        "windows": "dotnet {out}/GeoFence.dll"
+      },
+      "stdin": "",
+      "expected_output": "GeoFenceAI demo complete",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "SabbathWeaverAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SabbathWeaver",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/SabbathWeaver.dll",
+        "windows": "dotnet {out}/SabbathWeaver.dll"
+      },
+      "args": [
+        "--frames",
+        "3"
+      ],
+      "stdin": "",
+      "expected_output": "Sabbath Weaver finished.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Oracle Out (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/OracleOut",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/OracleOut.dll",
+        "windows": "dotnet {out}/OracleOut.dll"
+      },
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "MemNonAIME (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/MemNon",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/MemNon.dll",
+        "windows": "dotnet {out}/MemNon.dll"
+      },
+      "stdin": "",
+      "expected_output": "Element 2: id=3, value=3.8",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "SaulWattsTurbine (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SaulWatts",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/SaulWatts.dll",
+        "windows": "dotnet {out}/SaulWatts.dll"
+      },
+      "stdin": "",
+      "expected_output": "SaulWatts Turbine demo complete.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "SOL-TriggerCognitionApp (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/SolTrigger",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/SolTrigger.dll",
+        "windows": "dotnet {out}/SolTrigger.dll"
+      },
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "VibeCodeAcademyAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/VibeCode",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/VibeCode.dll",
+        "windows": "dotnet {out}/VibeCode.dll"
+      },
+      "stdin": "5\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "PlatinumDomeAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/PlatinumDome",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/PlatinumDome.dll",
+        "windows": "dotnet {out}/PlatinumDome.dll"
+      },
+      "stdin": "0\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Cloud9AI99 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Cloud9",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Cloud9.dll",
+        "windows": "dotnet {out}/Cloud9.dll"
+      },
+      "stdin": "12\n",
+      "expected_output": "shutting down",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "ObserverEngine (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Observer",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Observer.dll",
+        "windows": "dotnet {out}/Observer.dll"
+      },
+      "stdin": "exit\n",
+      "expected_output": "",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "Call_VarsAI14 (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/CallVarsAI14",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/CallVarsAI14.dll",
+        "windows": "dotnet {out}/CallVarsAI14.dll"
+      },
+      "stdin": "",
+      "expected_output": "Final Result (perimeter): 12",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "AI MAN (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/AiMan",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/AiMan.dll",
+        "windows": "dotnet {out}/AiMan.dll"
+      },
+      "stdin": "",
+      "expected_output": "Ledger entries: 12",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "TheTransMuterAI (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/TransMuter",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/TransMuter.dll",
+        "windows": "dotnet {out}/TransMuter.dll"
+      },
+      "stdin": "",
+      "expected_output": "AI Optimization Score: 0.5500",
+      "timeout_seconds": 30,
+      "setup_files": [
+        "code_optimizer_model.tflite"
+      ]
+    },
+    {
+      "name": "QT (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Qt",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Qt.dll",
+        "windows": "dotnet {out}/Qt.dll"
+      },
+      "stdin": "",
+      "expected_output": "Done.",
+      "timeout_seconds": 30
+    },
+    {
+      "name": "RobotEngine (C#)",
+      "repo": "three-leg-hub/leg3 (not on GitHub yet)",
+      "source_dir": "/home/hatch/workspace/three-leg-hub/leg3/Robot",
+      "build": {
+        "linux": "dotnet build -o {out}",
+        "windows": "dotnet build -o {out}"
+      },
+      "run": {
+        "linux": "dotnet {out}/Robot.dll",
+        "windows": "dotnet {out}/Robot.dll"
+      },
+      "stdin": "",
+      "expected_output": "Particles: 10",
+      "timeout_seconds": 30
+    }
+  ]
+}
