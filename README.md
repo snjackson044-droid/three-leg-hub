@@ -642,3 +642,7 @@ or a demo mode before they can join.
 - **Leg 3 — C#:** the first program, Leg3, joined 2026-11-29 and
   passes in the hub. More C# programs follow the same pattern, built
   from scratch.
+
+## GitHub (2026-11-29)
+
+The hub lives at https://github.com/snjackson044-droid/three-leg-hub (main + dev). First push 2026-11-29 20:23 EST (commit 2a575670); second push the same evening (commit a3cdc988) after the C# registry entries were pointed at the repo — all 35 C# programs link there now instead of "not on GitHub yet". Latest full run: 71 of 71 in 5m 14s (log full-run-2026-11-29-links.log).
